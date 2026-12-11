@@ -1,0 +1,13 @@
+{
+  "name": "view-transition-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node local/main.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test test/domain.test.mjs test/host.test.mjs",
+    "test:browser": "node test/browser.mjs"
+  }
+}

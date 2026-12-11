@@ -1,0 +1,101 @@
+
+:root {
+  view-transition-name: none;
+  --travel-ms: 560ms;
+}
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(folio-stage) {
+  animation-duration: var(--travel-ms);
+  animation-timing-function: ease-in-out;
+}
+::view-transition-group(folio-art) {
+  z-index: 2;
+  animation-duration: var(--travel-ms);
+  animation-timing-function: cubic-bezier(.22,.7,.24,1);
+}
+::view-transition-image-pair(folio-stage),
+::view-transition-image-pair(folio-art) {
+  isolation: isolate;
+}
+::view-transition-old(folio-stage),
+::view-transition-new(folio-stage),
+::view-transition-old(folio-art),
+::view-transition-new(folio-art) {
+  animation-fill-mode: both;
+  animation-duration: var(--travel-ms);
+  animation-timing-function: linear;
+  mix-blend-mode: normal;
+}
+::view-transition-old(folio-stage) {
+  animation-name: page-out;
+}
+::view-transition-new(folio-stage) {
+  animation-name: page-in;
+}
+::view-transition-old(folio-art) {
+  animation-name: ink-out;
+}
+::view-transition-new(folio-art) {
+  animation-name: ink-in;
+}
+:root[data-recipe="wash"]::view-transition-old(folio-stage) {
+  animation-name: proof-out;
+  z-index: 1;
+}
+:root[data-recipe="wash"]::view-transition-new(folio-stage) {
+  animation-name: proof-in;
+}
+:root[data-recipe="wash"]::view-transition-old(folio-art) {
+  animation-name: plate-out;
+}
+:root[data-recipe="wash"]::view-transition-new(folio-art) {
+  animation-name: plate-in;
+}
+@keyframes page-out {
+  0%, 16% { opacity: 1; }
+  72%, 100% { opacity: 0; }
+}
+@keyframes page-in {
+  0%, 9% { opacity: 0; }
+  85%, 100% { opacity: 1; }
+}
+@keyframes ink-out {
+  0% { opacity: 1; }
+  64%, 100% { opacity: 0; }
+}
+@keyframes ink-in {
+  0% { opacity: 0; }
+  68%, 100% { opacity: 1; }
+}
+@keyframes proof-out {
+  0%, 18% { opacity: .96; }
+  48% { opacity: .42; }
+  73% { opacity: .38; }
+  92%, 100% { opacity: 0; }
+}
+@keyframes proof-in {
+  0% { opacity: .02; }
+  41% { opacity: .22; }
+  73% { opacity: .86; }
+  100% { opacity: 1; }
+}
+@keyframes plate-out {
+  0%, 7% { opacity: 1; }
+  47%, 100% { opacity: 0; }
+}
+@keyframes plate-in {
+  0%, 10% { opacity: 0; }
+  69%, 100% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(folio-stage),
+  ::view-transition-group(folio-art),
+  ::view-transition-old(folio-stage),
+  ::view-transition-new(folio-stage),
+  ::view-transition-old(folio-art),
+  ::view-transition-new(folio-art) {
+    animation-duration: 140ms !important;
+  }
+}

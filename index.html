@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>换场台账 | ViewTransitionLedger</title>
+  <link rel="stylesheet" href="/theme.css">
+  <link rel="stylesheet" href="/gallery/gallery.css">
+  <link rel="stylesheet" href="/transition/motion.css">
+  <link rel="stylesheet" href="/review/review.css">
+  <link rel="icon" href="/favicon.png">
+  <script type="module" src="/desk.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <div class="site-id">
+        <span class="logo" aria-hidden="true"></span>
+        <div><span class="product">ViewTransitionLedger</span><span class="site-subtitle">画册排练室</span></div>
+      </div>
+      <nav aria-label="工作台">
+        <a href="#studio">录制</a>
+        <a href="#review">审片</a>
+        <a href="#output">出样</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap desk">
+    <section id="studio" aria-labelledby="studio-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-id">潮线印集</p>
+          <h1 id="studio-title">画册换场台账</h1>
+          <p class="section-note">在展墙和目录之间排练，审阅原生画层与实拍样张。</p>
+        </div>
+        <span id="engine-label" class="engine"></span>
+      </div>
+      <div class="console">
+        <div class="toolbar">
+          <div class="view-switch" role="group" aria-label="图册视图">
+            <button type="button" data-view-target="wall" aria-pressed="true">展墙</button>
+            <button type="button" data-view-target="index" aria-pressed="false">目录</button>
+          </div>
+          <label class="control" for="recipe">配方<select id="recipe"></select></label>
+          <label class="control" for="paper">纸面<select id="paper"></select></label>
+          <label class="control" for="format">版宽<select id="format"></select></label>
+          <label class="toggle"><input type="checkbox" id="enable-shared" checked>共享图稿</label>
+          <button id="skip-motion" class="plain" type="button" disabled>结束动画</button>
+        </div>
+        <div class="studio-messages">
+          <p id="recipe-note"></p>
+          <p id="run-message" role="status" aria-live="polite">选择视图开始记录。</p>
+        </div>
+        <div class="proof-format" id="proof-format" data-format="flow" data-paper="ivory">
+          <div class="proof-framing"><span>观测版芯</span><span id="proof-title"></span></div>
+          <div class="proof-viewport" id="proof-viewport" tabindex="0" aria-label="可滚动的画册版芯">
+            <div id="plate-grid" class="plates"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="review-section" id="review" aria-labelledby="review-heading">
+      <div class="section-heading lower">
+        <div><p class="section-id">排练记录</p><h2 id="review-heading">审片区</h2></div>
+        <button type="button" id="clear-library" class="plain">清空索引</button>
+      </div>
+      <div class="review-layout">
+        <aside class="review-rail" aria-label="排练历史">
+          <h3>排练</h3>
+          <div id="run-history"></div>
+        </aside>
+        <div id="review-content" class="review-content" hidden>
+          <div class="review-top">
+            <h3 id="review-title"></h3>
+            <div class="actions">
+              <button id="pin-reference" type="button" class="plain" aria-pressed="false">设为参考</button>
+              <button id="replay" type="button" class="plain">重演</button>
+            </div>
+          </div>
+          <div id="review-summary"></div>
+          <div class="timeline">
+            <div class="timeline-header">
+              <div class="legend" aria-label="画层图例">
+                <span class="key-old">旧画面</span><span class="key-next">新画面</span><span class="key-art">旧图稿</span>
+              </div>
+              <label class="control" for="frame-select">当前帧<select id="frame-select"></select></label>
+            </div>
+            <canvas id="timeline-graph" aria-label="画层覆盖时线"></canvas>
+            <p id="frame-fact" class="quiet" aria-live="polite"></p>
+          </div>
+          <div id="exposures" class="exposures" aria-label="排练截图"></div>
+          <details open class="compare-panel">
+            <summary>与参考排练对照</summary>
+            <div id="reference-comparison"></div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="output-panel" id="output" aria-labelledby="output-title">
+      <div><p class="section-id">出版材料</p><h2 id="output-title">交付样张</h2></div>
+      <div class="actions">
+        <button type="button" id="print-sheet" class="primary" disabled>下载样张 HTML</button>
+        <button type="button" id="save-receipt" class="plain" disabled>下载排练报单</button>
+        <label class="file-button">
+          <span>打开排练报单</span>
+          <input type="file" id="open-receipt" accept=".json,application/json">
+        </label>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot">潮线印集 · 本机录制工作台</footer>
+</body>
+</html>
