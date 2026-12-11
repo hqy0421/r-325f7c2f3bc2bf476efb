@@ -1,0 +1,3764 @@
+{
+  "kind": "view-transition-ledger/take",
+  "version": 1,
+  "take": {
+    "id": "300e468c-b478-4fd9-8e75-4125fad75caa",
+    "created": 1796930245790,
+    "direction": {
+      "from": "wall",
+      "to": "index"
+    },
+    "context": {
+      "view": "wall",
+      "plate": "breakwater",
+      "paper": "ivory",
+      "format": "flow",
+      "shared": true,
+      "recipe": "cut",
+      "scroll": {
+        "left": 0,
+        "top": 0
+      }
+    },
+    "result": {
+      "mode": "native",
+      "ended": "finished"
+    },
+    "images": {
+      "before": {
+        "key": "before",
+        "at": 24.1,
+        "observedThrough": 188.4,
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        },
+        "media": {
+          "url": "/media/fbf90d5ae8a0756b7a238837279c3c626f2e6e4a66c4d51eda23fbaf7136cc1d.png",
+          "digest": "fbf90d5ae8a0756b7a238837279c3c626f2e6e4a66c4d51eda23fbaf7136cc1d",
+          "width": 1300,
+          "height": 900,
+          "bytes": 690532,
+          "requestedAt": 1796930245817,
+          "completedAt": 1796930245973
+        },
+        "error": null
+      },
+      "middle": {
+        "key": "middle",
+        "at": 309.1,
+        "observedThrough": 495.5,
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        },
+        "media": {
+          "url": "/media/2a6790091364a7f8844eba50c9eace93931333ef44ff5acc484cce91a8571fc1.png",
+          "digest": "2a6790091364a7f8844eba50c9eace93931333ef44ff5acc484cce91a8571fc1",
+          "width": 1300,
+          "height": 900,
+          "bytes": 379492,
+          "requestedAt": 1796930246102,
+          "completedAt": 1796930246280
+        },
+        "error": null
+      },
+      "after": {
+        "key": "after",
+        "at": 524.1,
+        "observedThrough": 599.1,
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        },
+        "media": {
+          "url": "/media/d11580e94792bfad2ea3968191928d568fbcdba31ef682ad7094a380d5de36ab.png",
+          "digest": "d11580e94792bfad2ea3968191928d568fbcdba31ef682ad7094a380d5de36ab",
+          "width": 1300,
+          "height": 900,
+          "bytes": 139680,
+          "requestedAt": 1796930246316,
+          "completedAt": 1796930246385
+        },
+        "error": null
+      }
+    },
+    "frames": [
+      {
+        "index": 0,
+        "at": 6.7,
+        "gap": null,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 1,
+        "at": 23.4,
+        "gap": 16.7,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 2,
+        "at": 40.1,
+        "gap": 16.7,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 3,
+        "at": 56.8,
+        "gap": 16.7,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 4,
+        "at": 73.3,
+        "gap": 16.5,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 5,
+        "at": 90,
+        "gap": 16.7,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 6,
+        "at": 106.7,
+        "gap": 16.7,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 7,
+        "at": 123.3,
+        "gap": 16.6,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 8,
+        "at": 140.1,
+        "gap": 16.8,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 9,
+        "at": 156.8,
+        "gap": 16.7,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 10,
+        "at": 173.4,
+        "gap": 16.6,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 11,
+        "at": 190,
+        "gap": 16.6,
+        "phase": "preparing",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "wall",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 273.25,
+            "height": 153
+          },
+          "caption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 94,
+            "y": 519.84,
+            "width": 216.25,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "cover",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 12,
+        "at": 206.7,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 1,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 1,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 0,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 0,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 0,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 0,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 0,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 0,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 13,
+        "at": 223.3,
+        "gap": 16.6,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 1,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.9,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.094,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 16.582999989017853,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 16.582999989017853,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 16.582999989017853,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 16.582999989017853,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 16.582999989017853,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 16.582999989017853,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 14,
+        "at": 240,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 1,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.05,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.8,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.188,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 33.282999989017846,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 33.282999989017846,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 33.282999989017846,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 33.282999989017846,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 33.282999989017846,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 33.282999989017846,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 15,
+        "at": 256.7,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.942,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.135,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.7,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.283,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 49.98299998901784,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 49.98299998901784,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 49.98299998901784,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 49.98299998901784,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 49.98299998901784,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 49.98299998901784,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 16,
+        "at": 273.4,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.828,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.219,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.599,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.377,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 66.68299998901783,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 66.68299998901783,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 66.68299998901783,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 66.68299998901783,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 66.68299998901783,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 66.68299998901783,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 17,
+        "at": 290.1,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.713,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.304,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.499,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.472,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 83.38299998901782,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 83.38299998901782,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 83.38299998901782,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 83.38299998901782,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 83.38299998901782,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 83.38299998901782,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 18,
+        "at": 306.7,
+        "gap": 16.6,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.599,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.388,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.399,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.566,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 99.98299998901783,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 99.98299998901783,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 99.98299998901783,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 99.98299998901783,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 99.98299998901783,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 99.98299998901783,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 19,
+        "at": 323.4,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.484,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.472,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.299,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.66,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 116.68299998901782,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 116.68299998901782,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 116.68299998901782,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 116.68299998901782,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 116.68299998901782,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 116.68299998901782,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 20,
+        "at": 340,
+        "gap": 16.6,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.37,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.556,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.199,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.754,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 133.28299998901784,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 133.28299998901784,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 133.28299998901784,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 133.28299998901784,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 133.28299998901784,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 133.28299998901784,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 21,
+        "at": 356.7,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.256,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.641,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0.099,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.848,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 149.98299998901788,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 149.98299998901788,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 149.98299998901788,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 149.98299998901788,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 149.98299998901788,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 149.98299998901788,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 22,
+        "at": 373.3,
+        "gap": 16.6,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.142,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.725,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 0.942,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 166.58299998901782,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 166.58299998901782,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 166.58299998901782,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 166.58299998901782,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 166.58299998901782,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 166.58299998901782,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 23,
+        "at": 390,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0.027,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.809,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 183.28299998901787,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 183.28299998901787,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 183.28299998901787,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 183.28299998901787,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 183.28299998901787,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 183.28299998901787,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 24,
+        "at": 406.7,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.894,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 199.9829999890178,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 199.9829999890178,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 199.9829999890178,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 199.9829999890178,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 199.9829999890178,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 199.9829999890178,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 25,
+        "at": 423.4,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 0.978,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 216.68299998901784,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 216.68299998901784,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 216.68299998901784,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 216.68299998901784,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 216.68299998901784,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 216.68299998901784,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 26,
+        "at": 440.1,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 233.3829999890178,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 233.3829999890178,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 233.3829999890178,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 233.3829999890178,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 233.3829999890178,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 233.3829999890178,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 27,
+        "at": 456.7,
+        "gap": 16.6,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "running",
+            "localTime": 249.98299998901786,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "running",
+            "localTime": 249.98299998901786,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "running",
+            "localTime": 249.98299998901786,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "running",
+            "localTime": 249.98299998901786,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "running",
+            "localTime": 249.98299998901786,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "running",
+            "localTime": 249.98299998901786,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 28,
+        "at": 473.4,
+        "gap": 16.7,
+        "phase": "play",
+        "layers": {
+          "folio-stage": {
+            "old": {
+              "animation": "page-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "page-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          },
+          "folio-art": {
+            "old": {
+              "animation": "ink-out",
+              "opacity": 0,
+              "mode": "normal"
+            },
+            "new": {
+              "animation": "ink-in",
+              "opacity": 1,
+              "mode": "normal"
+            }
+          }
+        },
+        "animations": [
+          {
+            "name": "-ua-view-transition-group-anim-folio-art",
+            "pseudo": "::view-transition-group(folio-art)",
+            "state": "finished",
+            "localTime": 260,
+            "duration": 260
+          },
+          {
+            "name": "-ua-view-transition-group-anim-folio-stage",
+            "pseudo": "::view-transition-group(folio-stage)",
+            "state": "finished",
+            "localTime": 260,
+            "duration": 260
+          },
+          {
+            "name": "page-in",
+            "pseudo": "::view-transition-new(folio-stage)",
+            "state": "finished",
+            "localTime": 260,
+            "duration": 260
+          },
+          {
+            "name": "page-out",
+            "pseudo": "::view-transition-old(folio-stage)",
+            "state": "finished",
+            "localTime": 260,
+            "duration": 260
+          },
+          {
+            "name": "ink-in",
+            "pseudo": "::view-transition-new(folio-art)",
+            "state": "finished",
+            "localTime": 260,
+            "duration": 260
+          },
+          {
+            "name": "ink-out",
+            "pseudo": "::view-transition-old(folio-art)",
+            "state": "finished",
+            "localTime": 260,
+            "duration": 260
+          }
+        ],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 29,
+        "at": 490,
+        "gap": 16.6,
+        "phase": "finished",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 30,
+        "at": 506.7,
+        "gap": 16.7,
+        "phase": "finished",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 31,
+        "at": 523.4,
+        "gap": 16.7,
+        "phase": "finished",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 32,
+        "at": 540,
+        "gap": 16.6,
+        "phase": "finished",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 33,
+        "at": 556.7,
+        "gap": 16.7,
+        "phase": "finished",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 34,
+        "at": 573.3,
+        "gap": 16.6,
+        "phase": "finished",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      },
+      {
+        "index": 35,
+        "at": 590,
+        "gap": 16.7,
+        "phase": "finished",
+        "layers": {},
+        "animations": [],
+        "layout": {
+          "plate": "breakwater",
+          "view": "index",
+          "viewBox": {
+            "x": 70,
+            "y": 345.84,
+            "width": 1160,
+            "height": 459
+          },
+          "art": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "visibleArt": {
+            "x": 84,
+            "y": 359.84,
+            "width": 76,
+            "height": 62
+          },
+          "caption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "visibleCaption": {
+            "x": 171,
+            "y": 371.52,
+            "width": 615,
+            "height": 19.88
+          },
+          "titleForeground": "rgb(24, 45, 52)",
+          "titleBackground": "rgb(248, 246, 237)",
+          "fontSize": 14.4,
+          "fit": "contain",
+          "position": "50% 50%",
+          "intrinsic": {
+            "width": 720,
+            "height": 480
+          },
+          "window": {
+            "width": 1300,
+            "height": 900,
+            "scale": 1,
+            "visualScale": 1,
+            "visualTop": 0,
+            "visualLeft": 0
+          },
+          "scroll": {
+            "x": 0,
+            "y": 0
+          },
+          "format": "flow",
+          "paper": "ivory"
+        }
+      }
+    ],
+    "events": [
+      {
+        "phase": "update",
+        "at": 193.2
+      },
+      {
+        "phase": "committed",
+        "at": 199.7
+      },
+      {
+        "phase": "ready",
+        "at": 199.7
+      },
+      {
+        "phase": "finished",
+        "at": 475.6
+      }
+    ],
+    "notes": [],
+    "elapsed": 599.5
+  }
+}

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对照表 · 叠印参考 vs 同方向快换（展墙→目录）</title>
+<style>
+:root{--ink:#182d34;--muted:#4e625f;--paper:#f3eee1;--card:#faf7eb;--line:#afb8ab;--green:#465f46;--rust:#933a28;--gold:#a9812f;}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"WenQuanYi Micro Hei","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:2rem 1.2rem 4rem}
+h1{font-size:1.9rem;margin:.2rem 0 .4rem;line-height:1.2} h2{font-size:1.35rem;margin:2.2rem 0 .8rem;border-left:5px solid var(--green);padding-left:.6rem} h3{font-size:1.05rem;margin:1.2rem 0 .4rem}
+.sub{color:var(--muted)} .mono{font-variant-numeric:tabular-nums;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.7rem;margin:1rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem}
+.card dt{color:var(--muted);font-size:.82rem} .card dd{margin:.1rem 0 0;font-weight:600}
+.badge{display:inline-block;padding:.1rem .55rem;border-radius:999px;font-size:.82rem;font-weight:700;white-space:nowrap}
+.badge.ok{background:#e3ecdd;color:#2f4a2c;border:1px solid #9db894} .badge.no{background:#f3e0da;color:var(--rust);border:1px solid #d3a497}
+.badge.warn{background:#f6ead0;color:#7a5a17;border:1px solid #d8bd7e}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.86rem}
+caption{caption-side:top;text-align:left;font-weight:700;font-size:.84rem;color:var(--ink,#2b2a24);padding:.5rem .25rem;background:transparent}
+th,td{border:1px solid #c8cdc0;padding:.32rem .45rem;text-align:right;white-space:nowrap} th{background:#e7e3d4;position:sticky;top:0}
+th.l,td.l{text-align:left} .table-scroll{overflow:auto;max-height:560px;border:1px solid var(--line);border-radius:8px}
+tr:nth-child(even) td{background:#f4f1e6}
+.tag{display:inline-block;padding:0 .4rem;border-radius:4px;font-size:.76rem;color:#fff}
+.tag-old{background:#8a5a2b}.tag-coexist{background:#465f46}.tag-arrival{background:#2f5d7a}.tag-transition{background:#7a7a6a}
+tr.hl-old td{outline:2px solid #c08a3e;outline-offset:-2px} tr.hl-coexist td{outline:2px solid var(--green);outline-offset:-2px}
+tr.hl-arrival td{outline:2px solid #2f5d7a;outline-offset:-2px}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 .4rem}
+.tabs button{font:inherit;padding:.5rem 1.1rem;border:1px solid var(--line);background:var(--card);border-radius:999px;cursor:pointer;font-weight:600;color:var(--ink)}
+.tabs button.active{background:var(--green);color:#fff;border-color:var(--green)}
+.stage-pane{display:none;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:1rem;margin-top:.6rem}
+.stage-pane.active{display:block}
+.pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem} @media(max-width:860px){.pair-grid{grid-template-columns:1fr}}
+.shot{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;height:auto} .shot .cap{padding:.55rem .7rem;font-size:.85rem}
+.shot .cap b{display:block;font-size:.92rem} .kv{color:var(--muted);font-size:.8rem}
+.verdict{padding:.45rem .7rem;font-size:.85rem;border-top:1px dashed var(--line)}
+.verdict.coexist{background:#e3ecdd}.verdict.late,.verdict.early{background:#f6ead0}.verdict.endpoint{background:#eef2ea}
+.notice{border-left:4px solid var(--gold);background:#f6ead0;padding:.7rem 1rem;border-radius:0 8px 8px 0;margin:.8rem 0}
+.rule{border-left:4px solid var(--rust);background:#f3e0da;padding:.7rem 1rem;border-radius:0 8px 8px 0;margin:.8rem 0}
+footer{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem;color:var(--muted);font-size:.82rem}
+.ref-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:1.2rem;align-items:start} @media(max-width:860px){.ref-hero{grid-template-columns:1fr}}
+.small{font-size:.82rem;color:var(--muted)}
+ul.tight li{margin:.2rem 0}
+</style></head><body><main class="wrap">
+<header>
+  <p class="sub">ViewTransitionLedger · 潮线印集 · 本机真实 Chromium View Transition 记录</p>
+  <h1>展墙 → 目录：叠印（参考）× 快换（同方向）首段帧位对照表</h1>
+  <p class="sub">参考 A：配方 <b>叠印 wash</b>，排练 <span class="mono">937d1dcc-51cb-467a-bc3e-ff5098caacf6</span>，2026/12/11 03:17:23（北京）。<br>
+  对照 B：配方 <b>快换 cut</b>，排练 <span class="mono">300e468c-b478-4fd9-8e75-4125fad75caa</span>，2026/12/11 03:17:25（北京）。<br>
+  浏览器 Chrome/156.0.8078.129（@1a2e4e6fe632976b81792a677a258fff32de7c05）· 窗口 1300×900 · deviceScaleFactor 1 · 全部 PNG 由本机 CDP <code>Page.captureScreenshot</code> 实拍。</p>
+</header>
+
+<section><h2>一、刊样前置核验：方向与选图一致</h2><table><thead><tr><th class="l">核验项</th><th class="l">参考 A · 叠印</th><th class="l">对照 B · 快换</th><th>结论</th></tr></thead><tbody><tr><td class="l">换场方向</td><td class="l mono">wall→index</td><td class="l mono">wall→index</td>
+    <td><span class="badge ok">相同</span></td></tr><tr><td class="l">选中图稿</td><td class="l mono">breakwater</td><td class="l mono">breakwater</td>
+    <td><span class="badge ok">相同</span></td></tr><tr><td class="l">纸面</td><td class="l mono">ivory</td><td class="l mono">ivory</td>
+    <td><span class="badge ok">相同</span></td></tr><tr><td class="l">校样版宽</td><td class="l mono">flow</td><td class="l mono">flow</td>
+    <td><span class="badge ok">相同</span></td></tr><tr><td class="l">共享图稿</td><td class="l mono">true</td><td class="l mono">true</td>
+    <td><span class="badge ok">相同</span></td></tr><tr><td class="l">配方（对照变量）</td><td class="l mono">wash 叠印</td><td class="l mono">cut 快换</td>
+    <td><span class="badge no">不同</span></td></tr></tbody></table>
+  <p class="sub">任务要求刊样前先确认两次排练的方向与选图一致：<b>一致，条件相合，按配对刊样出样。</b>（纸面／版宽／共享图稿亦一致；配方不同是本次刻意对照的变量。）</p></section>
+
+<section><h2>二、按阶段查看双方时点</h2>
+<p class="sub">点击阶段切换；下方帧表中属于该阶段的帧位会高亮。时点均给出相对 ready 的毫秒数以便跨配方比较。</p>
+<div class="tabs" role="tablist">
+  <button type="button" class="active" data-tab="old" role="tab">旧画面占主</button><button type="button" class="" data-tab="coexist" role="tab">新旧同场</button><button type="button" class="" data-tab="arrival" role="tab">只剩抵达</button>
+</div>
+<section class="stage-pane active" id="stage-old" data-stage="old">
+    <h3 style="margin-top:.2rem">旧画面占主 <span class="small">（判定：旧画面 opacity ≥ 0.60 且 ≥ 新画面）</span>
+      <span class="badge ok">两侧实拍成对</span></h3>
+    <div class="pair-grid">
+      
+    <div class="shot">
+      <img src="media/A-wash-ref-before.png" alt="A 参考排练 离场（before）">
+      <div class="cap">
+        <b>A 参考排练 · 叠印 wash · 1120ms — 离场（before）</b>
+        <div class="kv">文件 media/A-wash-ref-before.png · 原图 12681717846b84c4… · 690605 B</div>
+        <div class="kv">曝光时点 33 ms–211 ms（窗口 178 ms）；相关帧 #14 @rel 1ms 旧96%/新2%</div>
+        <div class="kv">阶段窗口：帧 #14–#39，相对 ready 1–417.6 ms（26 个采样帧）；代表帧 #39 @rel 417.6ms（旧 61%／新 20%）</div>
+      </div>
+      <div class="verdict endpoint">离场实拍 · 旧画面完整占主（换场启动前曝光）　|　裁剪 MAD：对离场 0，对抵达 93.14</div>
+    </div>
+      
+    <div class="shot">
+      <img src="media/B-cut-before.png" alt="B 对照排练 离场（before）">
+      <div class="cap">
+        <b>B 对照排练 · 快换 cut · 260ms — 离场（before）</b>
+        <div class="kv">文件 media/B-cut-before.png · 原图 fbf90d5ae8a0756b… · 690532 B</div>
+        <div class="kv">曝光时点 24 ms–188 ms（窗口 164 ms）；相关帧 #12 @rel 7ms 旧100%/新0%</div>
+        <div class="kv">阶段窗口：帧 #12–#17，相对 ready 7–90.4 ms（6 个采样帧）；代表帧 #17 @rel 90.4ms（旧 71%／新 30%）</div>
+      </div>
+      <div class="verdict endpoint">离场实拍 · 旧画面完整占主（换场启动前曝光）　|　裁剪 MAD：对离场 0，对抵达 93.14</div>
+    </div>
+    </div>
+    <div class=""><b>配对裁决：</b>两侧离场 PNG 均为换场启动前的真实展墙画面，版芯裁剪像素 MAD=0，配成一对。</div>
+  </section><section class="stage-pane " id="stage-coexist" data-stage="coexist">
+    <h3 style="margin-top:.2rem">新旧同场 <span class="small">（判定：旧画面 &gt; 0.12 且 新画面 &gt; 0.12）</span>
+      <span class="badge warn">未配成一对 · 按规则各自展示</span></h3>
+    <div class="pair-grid">
+      
+    <div class="shot">
+      <img src="media/A-wash-ref-middle.png" alt="A 参考排练 过渡（middle）">
+      <div class="cap">
+        <b>A 参考排练 · 叠印 wash · 1120ms — 过渡（middle）</b>
+        <div class="kv">文件 media/A-wash-ref-middle.png · 原图 88fdc9797c9e5ed4… · 544930 B</div>
+        <div class="kv">曝光时点 702 ms–899 ms（窗口 197 ms）；相关帧 #48 @rel 567.7ms 旧42%/新41%</div>
+        <div class="kv">阶段窗口：帧 #28–#71，相对 ready 234.3–950.9 ms（44 个采样帧）；代表帧 #49 @rel 584.3ms（旧 41%／新 44%）</div>
+      </div>
+      <div class="verdict coexist">过渡实拍 · 旧新两层同场并存（像素介于两端之间）　|　裁剪 MAD：对离场 56.88，对抵达 42.27</div>
+    </div>
+      
+    <div class="shot">
+      <img src="media/B-cut-middle.png" alt="B 对照排练 过渡（middle）">
+      <div class="cap">
+        <b>B 对照排练 · 快换 cut · 260ms — 过渡（middle）</b>
+        <div class="kv">文件 media/B-cut-middle.png · 原图 2a6790091364a7f8… · 379492 B</div>
+        <div class="kv">曝光时点 309 ms–496 ms（窗口 186 ms）；相关帧 #24 @rel 207ms 旧0%/新89%</div>
+        <div class="kv">阶段窗口：帧 #15–#22，相对 ready 57–173.6 ms（8 个采样帧）；代表帧 #19 @rel 123.7ms（旧 48%／新 47%）</div>
+      </div>
+      <div class="verdict late">过渡曝光落在同场尾段／抵达边界：旧层仅剩残影，不是均衡同场实拍　|　裁剪 MAD：对离场 85.33，对抵达 10.93</div>
+    </div>
+    </div>
+    <div class="rule"><b>配对裁决：</b>A（叠印）的 middle 曝光经时点相关与像素核验为真实双层同场；B（快换）的同场窗口仅约 117 ms，而 CDP 曝光管线窗口约 186 ms，其 middle 实拍落在同场尾段／抵达边界（与 B 抵达帧裁剪 MAD=10.93，与离场帧 MAD=85.33），没有取得均衡同场实拍。按规则此阶段不强行配对：A 侧展示已拍到的同场样张，B 侧展示其实际拍到的过渡样张并标明缘由；B 的同场时点仅由 RAF 帧采样佐证。</div>
+  </section><section class="stage-pane " id="stage-arrival" data-stage="arrival">
+    <h3 style="margin-top:.2rem">只剩抵达 <span class="small">（判定：旧画面 ≤ 0.10 且 新画面 ≥ 0.90）</span>
+      <span class="badge ok">两侧实拍成对</span></h3>
+    <div class="pair-grid">
+      
+    <div class="shot">
+      <img src="media/A-wash-ref-after.png" alt="A 参考排练 抵达（after）">
+      <div class="cap">
+        <b>A 参考排练 · 叠印 wash · 1120ms — 抵达（after）</b>
+        <div class="kv">文件 media/A-wash-ref-after.png · 原图 07cbdbf776d1fc51… · 139798 B</div>
+        <div class="kv">曝光时点 1400 ms–1473 ms（窗口 73 ms）；相关帧 #82 @rel 1134.2ms 旧0%/新100%</div>
+        <div class="kv">阶段窗口：帧 #73–#82，相对 ready 984.2–1134.2 ms（10 个采样帧）；代表帧 #73 @rel 984.2ms（旧 8%／新 94%）</div>
+      </div>
+      <div class="verdict endpoint">抵达实拍 · 只剩目录抵达画面（动画结束后曝光）　|　裁剪 MAD：对离场 93.14，对抵达 0</div>
+    </div>
+      
+    <div class="shot">
+      <img src="media/B-cut-after.png" alt="B 对照排练 抵达（after）">
+      <div class="cap">
+        <b>B 对照排练 · 快换 cut · 260ms — 抵达（after）</b>
+        <div class="kv">文件 media/B-cut-after.png · 原图 d11580e94792bfad… · 139680 B</div>
+        <div class="kv">曝光时点 524 ms–599 ms（窗口 75 ms）；相关帧 #28 @rel 273.7ms 旧0%/新100%</div>
+        <div class="kv">阶段窗口：帧 #25–#28，相对 ready 223.7–273.7 ms（4 个采样帧）；代表帧 #25 @rel 223.7ms（旧 0%／新 98%）</div>
+      </div>
+      <div class="verdict endpoint">抵达实拍 · 只剩目录抵达画面（动画结束后曝光）　|　裁剪 MAD：对离场 93.14，对抵达 0</div>
+    </div>
+    </div>
+    <div class=""><b>配对裁决：</b>两侧 after 均在 finished 与双 rAF 之后曝光，为干净的目录抵达画面，版芯裁剪像素 MAD=0，配成一对。快换 B 的最后一段完整可见：末帧旧 0／新 1（rel 274 ms），finished 于 rel 276 ms。</div>
+  </section>
+</section>
+
+<section><h2>三、两次排练首段帧位并排（全 17 对）</h2><div class="table-scroll"><table><thead><tr><th rowspan="2">首段帧位<br>（序）</th><th colspan="5" style="background:#dfe6d8">B 快换（本次）</th><th colspan="5" style="background:#e8e0cf">A 叠印（参考）</th><th rowspan="2">旧画面差<br>B−A</th></tr>
+  <tr><th>全局帧</th><th>时点 ms</th><th>相对 ready</th><th>旧画面</th><th>新画面</th><th>阶段</th><th>全局帧</th><th>时点 ms</th><th>相对 ready</th><th>旧画面</th><th>新画面</th><th>阶段</th></tr></thead><tbody><tr data-stage-a="old" data-stage-b="old">
+    <td class="mono">0</td>
+    <td class="mono">#12</td><td class="mono">207</td><td class="mono">7</td><td class="mono">100%</td><td class="mono">0%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">#14</td><td class="mono">233</td><td class="mono">1</td><td class="mono">96%</td><td class="mono">2%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">+4pp</td></tr><tr data-stage-a="old" data-stage-b="old">
+    <td class="mono">1</td>
+    <td class="mono">#13</td><td class="mono">223</td><td class="mono">23.6</td><td class="mono">100%</td><td class="mono">0%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">#15</td><td class="mono">249</td><td class="mono">17.7</td><td class="mono">96%</td><td class="mono">3%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">+4pp</td></tr><tr data-stage-a="old" data-stage-b="old">
+    <td class="mono">2</td>
+    <td class="mono">#14</td><td class="mono">240</td><td class="mono">40.3</td><td class="mono">100%</td><td class="mono">5%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">#16</td><td class="mono">266</td><td class="mono">34.3</td><td class="mono">96%</td><td class="mono">4%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">+4pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">3</td>
+    <td class="mono">#15</td><td class="mono">257</td><td class="mono">57</td><td class="mono">94%</td><td class="mono">14%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#17</td><td class="mono">283</td><td class="mono">51</td><td class="mono">96%</td><td class="mono">4%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-2pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">4</td>
+    <td class="mono">#16</td><td class="mono">273</td><td class="mono">73.7</td><td class="mono">83%</td><td class="mono">22%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#18</td><td class="mono">299</td><td class="mono">67.6</td><td class="mono">96%</td><td class="mono">5%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-13pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">5</td>
+    <td class="mono">#17</td><td class="mono">290</td><td class="mono">90.4</td><td class="mono">71%</td><td class="mono">30%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#19</td><td class="mono">316</td><td class="mono">84.3</td><td class="mono">96%</td><td class="mono">6%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-25pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">6</td>
+    <td class="mono">#18</td><td class="mono">307</td><td class="mono">107</td><td class="mono">60%</td><td class="mono">39%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#20</td><td class="mono">332</td><td class="mono">100.9</td><td class="mono">96%</td><td class="mono">6%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-36pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">7</td>
+    <td class="mono">#19</td><td class="mono">323</td><td class="mono">123.7</td><td class="mono">48%</td><td class="mono">47%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#21</td><td class="mono">349</td><td class="mono">117.6</td><td class="mono">96%</td><td class="mono">7%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-48pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">8</td>
+    <td class="mono">#20</td><td class="mono">340</td><td class="mono">140.3</td><td class="mono">37%</td><td class="mono">56%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#22</td><td class="mono">366</td><td class="mono">134.3</td><td class="mono">96%</td><td class="mono">8%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-59pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">9</td>
+    <td class="mono">#21</td><td class="mono">357</td><td class="mono">157</td><td class="mono">26%</td><td class="mono">64%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#23</td><td class="mono">383</td><td class="mono">151</td><td class="mono">96%</td><td class="mono">9%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-70pp</td></tr><tr data-stage-a="old" data-stage-b="coexist">
+    <td class="mono">10</td>
+    <td class="mono">#22</td><td class="mono">373</td><td class="mono">173.6</td><td class="mono">14%</td><td class="mono">73%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">#24</td><td class="mono">399</td><td class="mono">167.6</td><td class="mono">96%</td><td class="mono">9%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-82pp</td></tr><tr data-stage-a="old" data-stage-b="transition">
+    <td class="mono">11</td>
+    <td class="mono">#23</td><td class="mono">390</td><td class="mono">190.3</td><td class="mono">3%</td><td class="mono">81%</td><td><span class="tag tag-transition">层间过渡</span></td>
+    <td class="mono">#25</td><td class="mono">416</td><td class="mono">184.3</td><td class="mono">96%</td><td class="mono">10%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-93pp</td></tr><tr data-stage-a="old" data-stage-b="transition">
+    <td class="mono">12</td>
+    <td class="mono">#24</td><td class="mono">407</td><td class="mono">207</td><td class="mono">0%</td><td class="mono">89%</td><td><span class="tag tag-transition">层间过渡</span></td>
+    <td class="mono">#26</td><td class="mono">433</td><td class="mono">201</td><td class="mono">96%</td><td class="mono">11%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-96pp</td></tr><tr data-stage-a="old" data-stage-b="arrival">
+    <td class="mono">13</td>
+    <td class="mono">#25</td><td class="mono">423</td><td class="mono">223.7</td><td class="mono">0%</td><td class="mono">98%</td><td><span class="tag tag-arrival">只剩抵达</span></td>
+    <td class="mono">#27</td><td class="mono">449</td><td class="mono">217.6</td><td class="mono">94%</td><td class="mono">11%</td><td><span class="tag tag-old">旧画面占主</span></td>
+    <td class="mono">-94pp</td></tr><tr data-stage-a="coexist" data-stage-b="arrival">
+    <td class="mono">14</td>
+    <td class="mono">#26</td><td class="mono">440</td><td class="mono">240.4</td><td class="mono">0%</td><td class="mono">100%</td><td><span class="tag tag-arrival">只剩抵达</span></td>
+    <td class="mono">#28</td><td class="mono">466</td><td class="mono">234.3</td><td class="mono">91%</td><td class="mono">12%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">-91pp</td></tr><tr data-stage-a="coexist" data-stage-b="arrival">
+    <td class="mono">15</td>
+    <td class="mono">#27</td><td class="mono">457</td><td class="mono">257</td><td class="mono">0%</td><td class="mono">100%</td><td><span class="tag tag-arrival">只剩抵达</span></td>
+    <td class="mono">#29</td><td class="mono">483</td><td class="mono">251</td><td class="mono">88%</td><td class="mono">13%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">-88pp</td></tr><tr data-stage-a="coexist" data-stage-b="arrival">
+    <td class="mono">16</td>
+    <td class="mono">#28</td><td class="mono">473</td><td class="mono">273.7</td><td class="mono">0%</td><td class="mono">100%</td><td><span class="tag tag-arrival">只剩抵达</span></td>
+    <td class="mono">#30</td><td class="mono">499</td><td class="mono">267.7</td><td class="mono">86%</td><td class="mono">14%</td><td><span class="tag tag-coexist">新旧同场</span></td>
+    <td class="mono">-86pp</td></tr></tbody></table></div>
+  <p class="small">配对规则与工作台 <code>analysis/compare.js</code> 一致：取两次排练首段 <code>phase="play"</code> 的渲染采样帧，按帧序逐位并排，对数取较短一侧（B 有 17 帧、A 有 69 帧，本表 17 对）。「时点 ms」为 Recorder 自录起点的绝对时点（与工作台对照表相同），「相对 ready」为相对 ViewTransition ready 事件，便于跨配方对齐。A 的叠印长尾另有 52 帧（至 rel 1134.2 ms），其末段已在阶段区展示。</p></section>
+
+<section><h2>四、工作台原生对照面板留存</h2>
+<p class="sub">以下为工作台「与参考排练对照」面板实际渲染的检查结论与帧位表；该原表的表题即为 <b>「排练首段帧位对照」</b>（见 <span class="mono">review/panels.js</span>），应用自身默认只渲染前 8 行，完整 17 对见第三节。</p>
+<table><thead><tr><th class="l">核验项</th><th>面板结论</th></tr></thead><tbody>
+<tr><td class="l">换场方向</td><td><span class="badge ok">相同</span></td></tr><tr><td class="l">选中图稿</td><td><span class="badge ok">相同</span></td></tr><tr><td class="l">纸面</td><td><span class="badge ok">相同</span></td></tr><tr><td class="l">配方</td><td><span class="badge no">不同</span></td></tr><tr><td class="l">校样版宽</td><td><span class="badge ok">相同</span></td></tr>
+</tbody></table>
+<div class="table-scroll" style="max-height:none;margin-top:.6rem"><table><caption>排练首段帧位对照 · 工作台原表（前 8 行，逐字留存）</caption><thead><tr><th>帧位</th><th>本次时点</th><th>参考时点</th><th>本次旧画面</th><th>参考旧画面</th></tr></thead>
+<tbody><tr><td class="mono">0</td><td class="mono">207 ms</td><td class="mono">233 ms</td><td class="mono">100%</td><td class="mono">96%</td></tr><tr><td class="mono">1</td><td class="mono">223 ms</td><td class="mono">249 ms</td><td class="mono">100%</td><td class="mono">96%</td></tr><tr><td class="mono">2</td><td class="mono">240 ms</td><td class="mono">266 ms</td><td class="mono">100%</td><td class="mono">96%</td></tr><tr><td class="mono">3</td><td class="mono">257 ms</td><td class="mono">283 ms</td><td class="mono">94%</td><td class="mono">96%</td></tr><tr><td class="mono">4</td><td class="mono">273 ms</td><td class="mono">299 ms</td><td class="mono">83%</td><td class="mono">96%</td></tr><tr><td class="mono">5</td><td class="mono">290 ms</td><td class="mono">316 ms</td><td class="mono">71%</td><td class="mono">96%</td></tr><tr><td class="mono">6</td><td class="mono">307 ms</td><td class="mono">332 ms</td><td class="mono">60%</td><td class="mono">96%</td></tr><tr><td class="mono">7</td><td class="mono">323 ms</td><td class="mono">349 ms</td><td class="mono">48%</td><td class="mono">96%</td></tr></tbody></table></div>
+</section>
+
+<footer>
+  数据来源：<span class="mono">task/out/record-data.json</span>（完整帧/事件/图片索引）与 <span class="mono">stage-timing.json</span>。
+  帧透明度来自页面 <code>getComputedStyle(::view-transition-old/new(folio-stage))</code> 的 RAF 采样；PNG 为 CDP 合成实拍，两类时点各自保留。
+  生成脚本 <span class="mono">task/record.mjs · task/analyze.mjs · task/build.mjs</span>。
+</footer>
+</main>
+<script>
+const tabs = document.querySelectorAll('[data-tab]');
+const panes = document.querySelectorAll('.stage-pane');
+tabs.forEach(btn => btn.addEventListener('click', () => {
+  const key = btn.dataset.tab;
+  tabs.forEach(b => b.classList.toggle('active', b === btn));
+  panes.forEach(p => p.classList.toggle('active', p.dataset.stage === key));
+  document.querySelectorAll('tr[data-stage-a]').forEach(tr => {
+    tr.classList.remove('hl-old', 'hl-coexist', 'hl-arrival');
+    if (tr.dataset.stageA === key || tr.dataset.stageB === key) tr.classList.add('hl-' + key);
+  });
+}));
+</script>
+</body></html>

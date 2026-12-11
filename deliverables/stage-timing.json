@@ -1,0 +1,1483 @@
+{
+  "A": {
+    "role": "A-wash-ref",
+    "id": "937d1dcc-51cb-467a-bc3e-ff5098caacf6",
+    "recipe": "wash",
+    "direction": {
+      "from": "wall",
+      "to": "index"
+    },
+    "plate": "breakwater",
+    "paper": "ivory",
+    "format": "flow",
+    "shared": true,
+    "result": {
+      "mode": "native",
+      "ended": "finished"
+    },
+    "events": {
+      "update": 219.1,
+      "committed": 231.5,
+      "ready": 231.5,
+      "finished": 1367.7
+    },
+    "readyAt": 231.5,
+    "finishedAt": 1367.7,
+    "duration": 1136.2,
+    "playFrameCount": 69,
+    "series": [
+      {
+        "frame": 14,
+        "t": 232.5,
+        "rel": 1,
+        "old": 0.96,
+        "neu": 0.02,
+        "oldArt": 1,
+        "newArt": 0,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 15,
+        "t": 249.2,
+        "rel": 17.7,
+        "old": 0.96,
+        "neu": 0.027,
+        "oldArt": 1,
+        "newArt": 0,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 16,
+        "t": 265.8,
+        "rel": 34.3,
+        "old": 0.96,
+        "neu": 0.035,
+        "oldArt": 1,
+        "newArt": 0,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 17,
+        "t": 282.5,
+        "rel": 51,
+        "old": 0.96,
+        "neu": 0.042,
+        "oldArt": 1,
+        "newArt": 0,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 18,
+        "t": 299.1,
+        "rel": 67.6,
+        "old": 0.96,
+        "neu": 0.049,
+        "oldArt": 1,
+        "newArt": 0,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 19,
+        "t": 315.8,
+        "rel": 84.3,
+        "old": 0.96,
+        "neu": 0.056,
+        "oldArt": 0.989,
+        "newArt": 0,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 20,
+        "t": 332.4,
+        "rel": 100.9,
+        "old": 0.96,
+        "neu": 0.064,
+        "oldArt": 0.952,
+        "newArt": 0,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 21,
+        "t": 349.1,
+        "rel": 117.6,
+        "old": 0.96,
+        "neu": 0.071,
+        "oldArt": 0.915,
+        "newArt": 0.007,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 22,
+        "t": 365.8,
+        "rel": 134.3,
+        "old": 0.96,
+        "neu": 0.078,
+        "oldArt": 0.877,
+        "newArt": 0.032,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 23,
+        "t": 382.5,
+        "rel": 151,
+        "old": 0.96,
+        "neu": 0.085,
+        "oldArt": 0.84,
+        "newArt": 0.058,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 24,
+        "t": 399.1,
+        "rel": 167.6,
+        "old": 0.96,
+        "neu": 0.093,
+        "oldArt": 0.803,
+        "newArt": 0.083,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 25,
+        "t": 415.8,
+        "rel": 184.3,
+        "old": 0.96,
+        "neu": 0.1,
+        "oldArt": 0.766,
+        "newArt": 0.108,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 26,
+        "t": 432.5,
+        "rel": 201,
+        "old": 0.96,
+        "neu": 0.107,
+        "oldArt": 0.728,
+        "newArt": 0.133,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 27,
+        "t": 449.1,
+        "rel": 217.6,
+        "old": 0.936,
+        "neu": 0.114,
+        "oldArt": 0.691,
+        "newArt": 0.158,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 28,
+        "t": 465.8,
+        "rel": 234.3,
+        "old": 0.909,
+        "neu": 0.122,
+        "oldArt": 0.654,
+        "newArt": 0.184,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 29,
+        "t": 482.5,
+        "rel": 251,
+        "old": 0.882,
+        "neu": 0.129,
+        "oldArt": 0.617,
+        "newArt": 0.209,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 30,
+        "t": 499.2,
+        "rel": 267.7,
+        "old": 0.855,
+        "neu": 0.136,
+        "oldArt": 0.58,
+        "newArt": 0.234,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 31,
+        "t": 515.8,
+        "rel": 284.3,
+        "old": 0.829,
+        "neu": 0.143,
+        "oldArt": 0.543,
+        "newArt": 0.259,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 32,
+        "t": 532.4,
+        "rel": 300.9,
+        "old": 0.802,
+        "neu": 0.151,
+        "oldArt": 0.506,
+        "newArt": 0.284,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 33,
+        "t": 549.1,
+        "rel": 317.6,
+        "old": 0.775,
+        "neu": 0.158,
+        "oldArt": 0.468,
+        "newArt": 0.31,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 34,
+        "t": 565.7,
+        "rel": 334.2,
+        "old": 0.748,
+        "neu": 0.165,
+        "oldArt": 0.431,
+        "newArt": 0.335,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 35,
+        "t": 582.4,
+        "rel": 350.9,
+        "old": 0.722,
+        "neu": 0.172,
+        "oldArt": 0.394,
+        "newArt": 0.36,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 36,
+        "t": 599.1,
+        "rel": 367.6,
+        "old": 0.695,
+        "neu": 0.18,
+        "oldArt": 0.357,
+        "newArt": 0.385,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 37,
+        "t": 615.8,
+        "rel": 384.3,
+        "old": 0.668,
+        "neu": 0.187,
+        "oldArt": 0.319,
+        "newArt": 0.411,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 38,
+        "t": 632.5,
+        "rel": 401,
+        "old": 0.641,
+        "neu": 0.194,
+        "oldArt": 0.282,
+        "newArt": 0.436,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 39,
+        "t": 649.1,
+        "rel": 417.6,
+        "old": 0.614,
+        "neu": 0.201,
+        "oldArt": 0.245,
+        "newArt": 0.461,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 40,
+        "t": 665.8,
+        "rel": 434.3,
+        "old": 0.588,
+        "neu": 0.209,
+        "oldArt": 0.208,
+        "newArt": 0.486,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 41,
+        "t": 682.4,
+        "rel": 450.9,
+        "old": 0.561,
+        "neu": 0.216,
+        "oldArt": 0.171,
+        "newArt": 0.511,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 42,
+        "t": 699.1,
+        "rel": 467.6,
+        "old": 0.534,
+        "neu": 0.233,
+        "oldArt": 0.133,
+        "newArt": 0.537,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 43,
+        "t": 715.8,
+        "rel": 484.3,
+        "old": 0.507,
+        "neu": 0.263,
+        "oldArt": 0.096,
+        "newArt": 0.562,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 44,
+        "t": 732.5,
+        "rel": 501,
+        "old": 0.48,
+        "neu": 0.293,
+        "oldArt": 0.059,
+        "newArt": 0.587,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 45,
+        "t": 749.1,
+        "rel": 517.6,
+        "old": 0.454,
+        "neu": 0.323,
+        "oldArt": 0.022,
+        "newArt": 0.612,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 46,
+        "t": 765.8,
+        "rel": 534.3,
+        "old": 0.427,
+        "neu": 0.352,
+        "oldArt": 0,
+        "newArt": 0.638,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 47,
+        "t": 782.4,
+        "rel": 550.9,
+        "old": 0.418,
+        "neu": 0.382,
+        "oldArt": 0,
+        "newArt": 0.663,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 48,
+        "t": 799.2,
+        "rel": 567.7,
+        "old": 0.416,
+        "neu": 0.412,
+        "oldArt": 0,
+        "newArt": 0.688,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 49,
+        "t": 815.8,
+        "rel": 584.3,
+        "old": 0.413,
+        "neu": 0.442,
+        "oldArt": 0,
+        "newArt": 0.713,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 50,
+        "t": 832.4,
+        "rel": 600.9,
+        "old": 0.411,
+        "neu": 0.471,
+        "oldArt": 0,
+        "newArt": 0.738,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 51,
+        "t": 849.1,
+        "rel": 617.6,
+        "old": 0.409,
+        "neu": 0.501,
+        "oldArt": 0,
+        "newArt": 0.764,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 52,
+        "t": 865.8,
+        "rel": 634.3,
+        "old": 0.406,
+        "neu": 0.531,
+        "oldArt": 0,
+        "newArt": 0.789,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 53,
+        "t": 882.5,
+        "rel": 651,
+        "old": 0.404,
+        "neu": 0.561,
+        "oldArt": 0,
+        "newArt": 0.814,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 54,
+        "t": 899.1,
+        "rel": 667.6,
+        "old": 0.402,
+        "neu": 0.59,
+        "oldArt": 0,
+        "newArt": 0.839,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 55,
+        "t": 915.8,
+        "rel": 684.3,
+        "old": 0.399,
+        "neu": 0.62,
+        "oldArt": 0,
+        "newArt": 0.865,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 56,
+        "t": 932.4,
+        "rel": 700.9,
+        "old": 0.397,
+        "neu": 0.65,
+        "oldArt": 0,
+        "newArt": 0.89,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 57,
+        "t": 949.1,
+        "rel": 717.6,
+        "old": 0.394,
+        "neu": 0.68,
+        "oldArt": 0,
+        "newArt": 0.915,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 58,
+        "t": 965.7,
+        "rel": 734.2,
+        "old": 0.392,
+        "neu": 0.709,
+        "oldArt": 0,
+        "newArt": 0.94,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 59,
+        "t": 982.4,
+        "rel": 750.9,
+        "old": 0.39,
+        "neu": 0.739,
+        "oldArt": 0,
+        "newArt": 0.965,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 60,
+        "t": 999.1,
+        "rel": 767.6,
+        "old": 0.387,
+        "neu": 0.769,
+        "oldArt": 0,
+        "newArt": 0.991,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 61,
+        "t": 1015.8,
+        "rel": 784.3,
+        "old": 0.385,
+        "neu": 0.799,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 62,
+        "t": 1032.4,
+        "rel": 800.9,
+        "old": 0.383,
+        "neu": 0.828,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 63,
+        "t": 1049.1,
+        "rel": 817.6,
+        "old": 0.38,
+        "neu": 0.858,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 64,
+        "t": 1065.8,
+        "rel": 834.3,
+        "old": 0.352,
+        "neu": 0.867,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 65,
+        "t": 1082.4,
+        "rel": 850.9,
+        "old": 0.322,
+        "neu": 0.875,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 66,
+        "t": 1099.1,
+        "rel": 867.6,
+        "old": 0.292,
+        "neu": 0.883,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 67,
+        "t": 1115.7,
+        "rel": 884.2,
+        "old": 0.263,
+        "neu": 0.89,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 68,
+        "t": 1132.4,
+        "rel": 900.9,
+        "old": 0.233,
+        "neu": 0.898,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 69,
+        "t": 1149,
+        "rel": 917.5,
+        "old": 0.203,
+        "neu": 0.906,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 70,
+        "t": 1165.7,
+        "rel": 934.2,
+        "old": 0.174,
+        "neu": 0.914,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 71,
+        "t": 1182.4,
+        "rel": 950.9,
+        "old": 0.144,
+        "neu": 0.921,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 72,
+        "t": 1199.1,
+        "rel": 967.6,
+        "old": 0.114,
+        "neu": 0.929,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 73,
+        "t": 1215.7,
+        "rel": 984.2,
+        "old": 0.084,
+        "neu": 0.937,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 74,
+        "t": 1232.4,
+        "rel": 1000.9,
+        "old": 0.054,
+        "neu": 0.944,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 75,
+        "t": 1249.1,
+        "rel": 1017.6,
+        "old": 0.025,
+        "neu": 0.952,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 76,
+        "t": 1265.7,
+        "rel": 1034.2,
+        "old": 0,
+        "neu": 0.96,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 77,
+        "t": 1282.5,
+        "rel": 1051,
+        "old": 0,
+        "neu": 0.968,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 78,
+        "t": 1299.1,
+        "rel": 1067.6,
+        "old": 0,
+        "neu": 0.975,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 79,
+        "t": 1315.7,
+        "rel": 1084.2,
+        "old": 0,
+        "neu": 0.983,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 80,
+        "t": 1332.4,
+        "rel": 1100.9,
+        "old": 0,
+        "neu": 0.991,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 81,
+        "t": 1349.1,
+        "rel": 1117.6,
+        "old": 0,
+        "neu": 0.998,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      },
+      {
+        "frame": 82,
+        "t": 1365.7,
+        "rel": 1134.2,
+        "old": 0,
+        "neu": 1,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "proof-out",
+        "newAnim": "proof-in"
+      }
+    ],
+    "stages": {
+      "old-dominant": {
+        "label": "旧画面占主",
+        "count": 26,
+        "firstFrame": 14,
+        "firstRel": 1,
+        "firstT": 232.5,
+        "lastFrame": 39,
+        "lastRel": 417.6,
+        "lastT": 649.1,
+        "representative": {
+          "frame": 39,
+          "t": 649.1,
+          "rel": 417.6,
+          "old": 0.614,
+          "neu": 0.201,
+          "oldArt": 0.245,
+          "newArt": 0.461,
+          "oldAnim": "proof-out",
+          "newAnim": "proof-in"
+        }
+      },
+      "coexist": {
+        "label": "新旧同场",
+        "count": 44,
+        "firstFrame": 28,
+        "firstRel": 234.3,
+        "firstT": 465.8,
+        "lastFrame": 71,
+        "lastRel": 950.9,
+        "lastT": 1182.4,
+        "representative": {
+          "frame": 49,
+          "t": 815.8,
+          "rel": 584.3,
+          "old": 0.413,
+          "neu": 0.442,
+          "oldArt": 0,
+          "newArt": 0.713,
+          "oldAnim": "proof-out",
+          "newAnim": "proof-in"
+        }
+      },
+      "arrival-only": {
+        "label": "只剩抵达",
+        "count": 10,
+        "firstFrame": 73,
+        "firstRel": 984.2,
+        "firstT": 1215.7,
+        "lastFrame": 82,
+        "lastRel": 1134.2,
+        "lastT": 1365.7,
+        "representative": {
+          "frame": 73,
+          "t": 1215.7,
+          "rel": 984.2,
+          "old": 0.084,
+          "neu": 0.937,
+          "oldArt": 0,
+          "newArt": 1,
+          "oldAnim": "proof-out",
+          "newAnim": "proof-in"
+        }
+      }
+    },
+    "exposures": {
+      "before": {
+        "at": 33.4,
+        "observedThrough": 211.3,
+        "windowMs": 177.9,
+        "nearestAtMid": {
+          "frame": 14,
+          "t": 232.5,
+          "rel": 1,
+          "old": 0.96,
+          "neu": 0.02
+        },
+        "nearestAtExposureEnd": {
+          "frame": 14,
+          "t": 232.5,
+          "rel": 1,
+          "old": 0.96,
+          "neu": 0.02
+        },
+        "digest": "12681717846b84c4",
+        "bytes": 690605
+      },
+      "middle": {
+        "at": 702,
+        "observedThrough": 899.3,
+        "windowMs": 197.3,
+        "nearestAtMid": {
+          "frame": 48,
+          "t": 799.2,
+          "rel": 567.7,
+          "old": 0.416,
+          "neu": 0.412
+        },
+        "nearestAtExposureEnd": {
+          "frame": 54,
+          "t": 899.1,
+          "rel": 667.6,
+          "old": 0.402,
+          "neu": 0.59
+        },
+        "digest": "88fdc9797c9e5ed4",
+        "bytes": 544930
+      },
+      "after": {
+        "at": 1399.7,
+        "observedThrough": 1472.8,
+        "windowMs": 73.1,
+        "nearestAtMid": {
+          "frame": 82,
+          "t": 1365.7,
+          "rel": 1134.2,
+          "old": 0,
+          "neu": 1
+        },
+        "nearestAtExposureEnd": {
+          "frame": 82,
+          "t": 1365.7,
+          "rel": 1134.2,
+          "old": 0,
+          "neu": 1
+        },
+        "digest": "07cbdbf776d1fc51",
+        "bytes": 139798
+      }
+    }
+  },
+  "B": {
+    "role": "B-cut",
+    "id": "300e468c-b478-4fd9-8e75-4125fad75caa",
+    "recipe": "cut",
+    "direction": {
+      "from": "wall",
+      "to": "index"
+    },
+    "plate": "breakwater",
+    "paper": "ivory",
+    "format": "flow",
+    "shared": true,
+    "result": {
+      "mode": "native",
+      "ended": "finished"
+    },
+    "events": {
+      "update": 193.2,
+      "committed": 199.7,
+      "ready": 199.7,
+      "finished": 475.6
+    },
+    "readyAt": 199.7,
+    "finishedAt": 475.6,
+    "duration": 275.9,
+    "playFrameCount": 17,
+    "series": [
+      {
+        "frame": 12,
+        "t": 206.7,
+        "rel": 7,
+        "old": 1,
+        "neu": 0,
+        "oldArt": 1,
+        "newArt": 0,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 13,
+        "t": 223.3,
+        "rel": 23.6,
+        "old": 1,
+        "neu": 0,
+        "oldArt": 0.9,
+        "newArt": 0.094,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 14,
+        "t": 240,
+        "rel": 40.3,
+        "old": 1,
+        "neu": 0.05,
+        "oldArt": 0.8,
+        "newArt": 0.188,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 15,
+        "t": 256.7,
+        "rel": 57,
+        "old": 0.942,
+        "neu": 0.135,
+        "oldArt": 0.7,
+        "newArt": 0.283,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 16,
+        "t": 273.4,
+        "rel": 73.7,
+        "old": 0.828,
+        "neu": 0.219,
+        "oldArt": 0.599,
+        "newArt": 0.377,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 17,
+        "t": 290.1,
+        "rel": 90.4,
+        "old": 0.713,
+        "neu": 0.304,
+        "oldArt": 0.499,
+        "newArt": 0.472,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 18,
+        "t": 306.7,
+        "rel": 107,
+        "old": 0.599,
+        "neu": 0.388,
+        "oldArt": 0.399,
+        "newArt": 0.566,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 19,
+        "t": 323.4,
+        "rel": 123.7,
+        "old": 0.484,
+        "neu": 0.472,
+        "oldArt": 0.299,
+        "newArt": 0.66,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 20,
+        "t": 340,
+        "rel": 140.3,
+        "old": 0.37,
+        "neu": 0.556,
+        "oldArt": 0.199,
+        "newArt": 0.754,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 21,
+        "t": 356.7,
+        "rel": 157,
+        "old": 0.256,
+        "neu": 0.641,
+        "oldArt": 0.099,
+        "newArt": 0.848,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 22,
+        "t": 373.3,
+        "rel": 173.6,
+        "old": 0.142,
+        "neu": 0.725,
+        "oldArt": 0,
+        "newArt": 0.942,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 23,
+        "t": 390,
+        "rel": 190.3,
+        "old": 0.027,
+        "neu": 0.809,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 24,
+        "t": 406.7,
+        "rel": 207,
+        "old": 0,
+        "neu": 0.894,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 25,
+        "t": 423.4,
+        "rel": 223.7,
+        "old": 0,
+        "neu": 0.978,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 26,
+        "t": 440.1,
+        "rel": 240.4,
+        "old": 0,
+        "neu": 1,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 27,
+        "t": 456.7,
+        "rel": 257,
+        "old": 0,
+        "neu": 1,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      },
+      {
+        "frame": 28,
+        "t": 473.4,
+        "rel": 273.7,
+        "old": 0,
+        "neu": 1,
+        "oldArt": 0,
+        "newArt": 1,
+        "oldAnim": "page-out",
+        "newAnim": "page-in"
+      }
+    ],
+    "stages": {
+      "old-dominant": {
+        "label": "旧画面占主",
+        "count": 6,
+        "firstFrame": 12,
+        "firstRel": 7,
+        "firstT": 206.7,
+        "lastFrame": 17,
+        "lastRel": 90.4,
+        "lastT": 290.1,
+        "representative": {
+          "frame": 17,
+          "t": 290.1,
+          "rel": 90.4,
+          "old": 0.713,
+          "neu": 0.304,
+          "oldArt": 0.499,
+          "newArt": 0.472,
+          "oldAnim": "page-out",
+          "newAnim": "page-in"
+        }
+      },
+      "coexist": {
+        "label": "新旧同场",
+        "count": 8,
+        "firstFrame": 15,
+        "firstRel": 57,
+        "firstT": 256.7,
+        "lastFrame": 22,
+        "lastRel": 173.6,
+        "lastT": 373.3,
+        "representative": {
+          "frame": 19,
+          "t": 323.4,
+          "rel": 123.7,
+          "old": 0.484,
+          "neu": 0.472,
+          "oldArt": 0.299,
+          "newArt": 0.66,
+          "oldAnim": "page-out",
+          "newAnim": "page-in"
+        }
+      },
+      "arrival-only": {
+        "label": "只剩抵达",
+        "count": 4,
+        "firstFrame": 25,
+        "firstRel": 223.7,
+        "firstT": 423.4,
+        "lastFrame": 28,
+        "lastRel": 273.7,
+        "lastT": 473.4,
+        "representative": {
+          "frame": 25,
+          "t": 423.4,
+          "rel": 223.7,
+          "old": 0,
+          "neu": 0.978,
+          "oldArt": 0,
+          "newArt": 1,
+          "oldAnim": "page-out",
+          "newAnim": "page-in"
+        }
+      }
+    },
+    "exposures": {
+      "before": {
+        "at": 24.1,
+        "observedThrough": 188.4,
+        "windowMs": 164.3,
+        "nearestAtMid": {
+          "frame": 12,
+          "t": 206.7,
+          "rel": 7,
+          "old": 1,
+          "neu": 0
+        },
+        "nearestAtExposureEnd": {
+          "frame": 12,
+          "t": 206.7,
+          "rel": 7,
+          "old": 1,
+          "neu": 0
+        },
+        "digest": "fbf90d5ae8a0756b",
+        "bytes": 690532
+      },
+      "middle": {
+        "at": 309.1,
+        "observedThrough": 495.5,
+        "windowMs": 186.4,
+        "nearestAtMid": {
+          "frame": 24,
+          "t": 406.7,
+          "rel": 207,
+          "old": 0,
+          "neu": 0.894
+        },
+        "nearestAtExposureEnd": {
+          "frame": 28,
+          "t": 473.4,
+          "rel": 273.7,
+          "old": 0,
+          "neu": 1
+        },
+        "digest": "2a6790091364a7f8",
+        "bytes": 379492
+      },
+      "after": {
+        "at": 524.1,
+        "observedThrough": 599.1,
+        "windowMs": 75,
+        "nearestAtMid": {
+          "frame": 28,
+          "t": 473.4,
+          "rel": 273.7,
+          "old": 0,
+          "neu": 1
+        },
+        "nearestAtExposureEnd": {
+          "frame": 28,
+          "t": 473.4,
+          "rel": 273.7,
+          "old": 0,
+          "neu": 1
+        },
+        "digest": "d11580e94792bfad",
+        "bytes": 139680
+      }
+    }
+  },
+  "pixel": {
+    "fullMad": {
+      "A-wash-ref:before": {
+        "A-wash-ref:before": 0,
+        "A-wash-ref:middle": 26.39,
+        "A-wash-ref:after": 43.22,
+        "B-cut:before": 0.07,
+        "B-cut:middle": 39.61,
+        "B-cut:after": 43.29
+      },
+      "A-wash-ref:middle": {
+        "A-wash-ref:before": 26.39,
+        "A-wash-ref:middle": 0,
+        "A-wash-ref:after": 19.63,
+        "B-cut:before": 26.46,
+        "B-cut:middle": 14.89,
+        "B-cut:after": 19.7
+      },
+      "A-wash-ref:after": {
+        "A-wash-ref:before": 43.22,
+        "A-wash-ref:middle": 19.63,
+        "A-wash-ref:after": 0,
+        "B-cut:before": 43.29,
+        "B-cut:middle": 5.18,
+        "B-cut:after": 0.07
+      },
+      "B-cut:before": {
+        "A-wash-ref:before": 0.07,
+        "A-wash-ref:middle": 26.46,
+        "A-wash-ref:after": 43.29,
+        "B-cut:before": 0,
+        "B-cut:middle": 39.54,
+        "B-cut:after": 43.22
+      },
+      "B-cut:middle": {
+        "A-wash-ref:before": 39.61,
+        "A-wash-ref:middle": 14.89,
+        "A-wash-ref:after": 5.18,
+        "B-cut:before": 39.54,
+        "B-cut:middle": 0,
+        "B-cut:after": 5.11
+      },
+      "B-cut:after": {
+        "A-wash-ref:before": 43.29,
+        "A-wash-ref:middle": 19.7,
+        "A-wash-ref:after": 0.07,
+        "B-cut:before": 43.22,
+        "B-cut:middle": 5.11,
+        "B-cut:after": 0
+      }
+    },
+    "cropMad": {
+      "A-wash-ref:before": {
+        "A-wash-ref:before": 0,
+        "A-wash-ref:middle": 56.88,
+        "A-wash-ref:after": 93.14,
+        "B-cut:before": 0,
+        "B-cut:middle": 85.33,
+        "B-cut:after": 93.14
+      },
+      "A-wash-ref:middle": {
+        "A-wash-ref:before": 56.88,
+        "A-wash-ref:middle": 0,
+        "A-wash-ref:after": 42.27,
+        "B-cut:before": 56.88,
+        "B-cut:middle": 32.02,
+        "B-cut:after": 42.27
+      },
+      "A-wash-ref:after": {
+        "A-wash-ref:before": 93.14,
+        "A-wash-ref:middle": 42.27,
+        "A-wash-ref:after": 0,
+        "B-cut:before": 93.14,
+        "B-cut:middle": 10.93,
+        "B-cut:after": 0
+      },
+      "B-cut:before": {
+        "A-wash-ref:before": 0,
+        "A-wash-ref:middle": 56.88,
+        "A-wash-ref:after": 93.14,
+        "B-cut:before": 0,
+        "B-cut:middle": 85.33,
+        "B-cut:after": 93.14
+      },
+      "B-cut:middle": {
+        "A-wash-ref:before": 85.33,
+        "A-wash-ref:middle": 32.02,
+        "A-wash-ref:after": 10.93,
+        "B-cut:before": 85.33,
+        "B-cut:middle": 0,
+        "B-cut:after": 10.93
+      },
+      "B-cut:after": {
+        "A-wash-ref:before": 93.14,
+        "A-wash-ref:middle": 42.27,
+        "A-wash-ref:after": 0,
+        "B-cut:before": 93.14,
+        "B-cut:middle": 10.93,
+        "B-cut:after": 0
+      }
+    },
+    "mean": {
+      "A-wash-ref:before": {
+        "r": 193,
+        "g": 197,
+        "b": 190
+      },
+      "A-wash-ref:middle": {
+        "r": 221,
+        "g": 222,
+        "b": 214
+      },
+      "A-wash-ref:after": {
+        "r": 235,
+        "g": 236,
+        "b": 227
+      },
+      "B-cut:before": {
+        "r": 193,
+        "g": 197,
+        "b": 190
+      },
+      "B-cut:middle": {
+        "r": 233,
+        "g": 234,
+        "b": 225
+      },
+      "B-cut:after": {
+        "r": 235,
+        "g": 236,
+        "b": 227
+      }
+    }
+  },
+  "comparisonDom": {
+    "text": "换场方向\n相同\n选中图稿\n相同\n纸面\n相同\n配方\n不同\n校样版宽\n相同\n排练首段帧位对照\n帧位\t本次时点\t参考时点\t本次旧画面\t参考旧画面\n0\t207 ms\t233 ms\t100%\t96%\n1\t223 ms\t249 ms\t100%\t96%\n2\t240 ms\t266 ms\t100%\t96%\n3\t257 ms\t283 ms\t94%\t96%\n4\t273 ms\t299 ms\t83%\t96%\n5\t290 ms\t316 ms\t71%\t96%\n6\t307 ms\t332 ms\t60%\t96%\n7\t323 ms\t349 ms\t48%\t96%",
+    "checks": [
+      {
+        "label": "换场方向",
+        "value": "相同"
+      },
+      {
+        "label": "选中图稿",
+        "value": "相同"
+      },
+      {
+        "label": "纸面",
+        "value": "相同"
+      },
+      {
+        "label": "配方",
+        "value": "不同"
+      },
+      {
+        "label": "校样版宽",
+        "value": "相同"
+      }
+    ],
+    "rows": [
+      [
+        "0",
+        "207 ms",
+        "233 ms",
+        "100%",
+        "96%"
+      ],
+      [
+        "1",
+        "223 ms",
+        "249 ms",
+        "100%",
+        "96%"
+      ],
+      [
+        "2",
+        "240 ms",
+        "266 ms",
+        "100%",
+        "96%"
+      ],
+      [
+        "3",
+        "257 ms",
+        "283 ms",
+        "94%",
+        "96%"
+      ],
+      [
+        "4",
+        "273 ms",
+        "299 ms",
+        "83%",
+        "96%"
+      ],
+      [
+        "5",
+        "290 ms",
+        "316 ms",
+        "71%",
+        "96%"
+      ],
+      [
+        "6",
+        "307 ms",
+        "332 ms",
+        "60%",
+        "96%"
+      ],
+      [
+        "7",
+        "323 ms",
+        "349 ms",
+        "48%",
+        "96%"
+      ]
+    ]
+  }
+}
